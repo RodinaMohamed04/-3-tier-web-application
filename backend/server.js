@@ -15,7 +15,9 @@ const dbConfig = {
     user: process.env.DB_USER || 'root',
     password: process.env.DB_PASSWORD || 'root',
     database: process.env.DB_NAME || 'user_db',
-    port: 3306
+    port: 3306,
+    // added
+    allowPublicKeyRetrieval: true
 };
 
 const db = mysql.createPool(dbConfig);
